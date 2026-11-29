@@ -1,0 +1,19 @@
+{
+  "profile": {
+    "name": "Manhal Khwashki",
+    "title": "Senior Flutter Developer",
+    "bio": "6+ years building production mobile apps with Flutter, Dart, Kotlin and Firebase.",
+    "github": "https://github.com/YOUR_USERNAME",
+    "linkedin": "https://www.linkedin.com/in/YOUR_PROFILE",
+    "email": "you@example.com"
+  },
+  "apps": [
+    {
+      "play": "https://play.google.com/store/apps/details?id=com.example.app",
+      "appstore": "https://apps.apple.com/us/app/example/id1234567890"
+    },
+    {
+      "play": "https://play.google.com/store/apps/details?id=com.example.androidonly"
+    }
+  ]
+}
